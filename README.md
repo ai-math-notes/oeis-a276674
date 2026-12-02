@@ -23,4 +23,4 @@ A research note on [OEIS A276674](https://oeis.org/A276674): the numbers n for w
 - Code (`code/`): MIT, see `LICENSE-CODE`.
 
 ## How to cite
-See `CITATION.cff`. The DOI will be added after the Zenodo release.
+See `CITATION.cff`. DOI (version 1.0): [10.5281/zenodo.24754510](https://doi.org/10.5281/zenodo.24754510).
