@@ -7,5 +7,6 @@ authors:
   - family-names: "Iwama"
     given-names: "Seiichi"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24754510"
 abstract: "Partial results on OEIS A276674 (numbers n with no solution to x - lambda(x) = n, lambda the Carmichael function): an exact search bound x <= 2n (outside odd prime powers), a proof of the OEIS conjecture x <= 4m for n = 2m, gcd obstructions for odd semiprimes, an exact counting identity and inflow bound, a semiprime collision identity, exact computations to 5*10^6, and a diagnosis of why covering systems and the Banks-Luca sieve do not settle infinitude. Mathematics produced and cross-checked by Gemini Neon (Google) and Claude Opus 5.5 (Anthropic); coordinated and released by the listed author; not checked by a human expert; not peer reviewed."
 keywords: ["OEIS A276674", "Carmichael function", "noncototients", "elementary number theory"]
